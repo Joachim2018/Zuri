@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Order a personalised Zuri Wrist Wonders bracelet. Tell us the name or message you want on your bracelet.">
+  <meta name="theme-color" content="#632b58">
+  <title>Customer Order | Zuri Wrist Wonders</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topbar">A LITTLE LUXURY, A LOT OF PERSONALITY · UGANDAN ORDERS WELCOME</div>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html" aria-label="Zuri Wrist Wonders home"><span class="brandmark">Z</span><span class="brandname">ZURI<small>WRIST WONDERS</small></span></a>
+    <nav class="navlinks" id="navlinks" aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="products.html">Products</a><a href="gallery.html">Gallery</a><a href="customer-order.html" aria-current="page">Customer Order</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+    </nav>
+    <a class="navcta" href="products.html">View bracelets ↗</a>
+    <button class="menu" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navlinks">☰</button>
+  </div>
+</header>
+<main>
+  <section class="page-hero"><div class="wrap"><div class="eyebrow">Made personal</div><h1>Your words. Your Zuri.</h1><p>Tell us what you want on your bracelet, and share any colours or style ideas. Your message opens in WhatsApp or email for you to review and send.</p></div></section>
+  <section class="page-content contact-section"><div class="wrap"><div class="row g-4 align-items-stretch">
+    <div class="col-lg-7"><div class="contact-card">
+      <form id="orderForm">
+        <div class="row g-3">
+          <div class="col-md-6"><label class="form-label" for="customerName">Your name</label><input class="form-control" id="customerName" name="name" autocomplete="name" required></div>
+          <div class="col-md-6"><label class="form-label" for="customerEmail">Email address</label><input class="form-control" id="customerEmail" name="email" type="email" autocomplete="email" required></div>
+          <div class="col-12"><label class="form-label" for="braceletWords">What would you like on your bracelet?</label><textarea class="form-control" id="braceletWords" name="braceletWords" rows="3" maxlength="120" placeholder="Name, initials, a special word, or message..." required></textarea></div>
+          <div class="col-12"><label class="form-label" for="orderNotes">Style, colours, size or other details <span class="text-muted">(optional)</span></label><textarea class="form-control" id="orderNotes" name="notes" rows="2" placeholder="Tell us what you have in mind"></textarea></div>
+          <div class="col-12 d-flex flex-wrap gap-2 pt-2"><button class="btn" type="submit" data-send="whatsapp">Send on WhatsApp ↗</button><button class="btn secondary" type="submit" data-send="email">Send by email ✉</button></div>
+        </div>
+      </form>
+      <p class="small text-muted mt-3 mb-0">Your message opens in your chosen app for you to review and send.</p>
+    </div></div>
+    <div class="col-lg-5"><div class="contact-card">
+      <div class="eyebrow">Need a hand?</div><h2 class="contact-title mt-2">Let's create something meaningful</h2>
+      <p>We'll confirm the design, price, availability and delivery before your order is final.</p>
+      <p class="mb-2"><strong>WhatsApp:</strong> <a href="https://wa.me/256709560335" target="_blank" rel="noopener">+256 709 560 335</a></p>
+      <p><strong>Email:</strong> <a href="mailto:zuriwristwonders@gmail.com">zuriwristwonders@gmail.com</a></p>
+      <a class="btn mt-2" href="products.html">Browse the collections</a>
+    </div></div>
+  </div></div></section>
+</main>
+<footer><div class="wrap">
+  <div class="footer-grid">
+    <div><div class="footer-brand">Zuri Wrist Wonders<small>EVERY WRIST HAS A STORY.</small></div><p class="footer-description">A little luxury, a lot of personality. Discover your next favourite bracelet.</p></div>
+    <div class="footer-col"><h4>Explore</h4><a href="index.html">Home</a><a href="products.html">Products</a><a href="gallery.html">Gallery</a><a href="customer-order.html">Customer order</a><a href="about.html">Our story</a><a href="contact.html">Contact</a></div>
+    <div class="footer-col"><h4>Get in touch</h4><a href="https://wa.me/256709560335" target="_blank" rel="noopener">WhatsApp: +256 709 560 335</a><a href="mailto:zuriwristwonders@gmail.com">zuriwristwonders@gmail.com</a><p>Kampala, Uganda · International delivery</p></div>
+  </div>
+  <div class="social-links mt-4" aria-label="Social media"><a href="https://www.facebook.com/search/top?q=Zuri%20Wrist%20Wonders" target="_blank" rel="noopener">Facebook</a><a href="https://x.com/search?q=Zuri%20Wrist%20Wonders" target="_blank" rel="noopener">Twitter / X</a><a href="https://www.instagram.com/zuri.wristwonders/" target="_blank" rel="noopener">Instagram</a><a href="https://www.linkedin.com/search/results/companies/?keywords=Zuri%20Wrist%20Wonders" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.tiktok.com/@zuri.wristwonders" target="_blank" rel="noopener">TikTok</a></div>
+  <div class="copyright"><span>© <span id="year"></span> Zuri Wrist Wonders. All rights reserved.</span><span>Made with care ♡</span></div>
+</div></footer>
+<a class="whatsapp-float" href="https://wa.me/256709560335?text=Hello%20Zuri%20Wrist%20Wonders%21%20I%27d%20like%20to%20enquire%20about%20your%20bracelets." target="_blank" rel="noopener">☏ WhatsApp us</a>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
